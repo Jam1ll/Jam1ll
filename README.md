@@ -6,7 +6,7 @@
 
 ### Core Stack & Tools
 
-- **Backend:** Java (Spring Boot, Spring Cloud), C# (.NET), Python, C++
+- **Backend:** Java (Spring Boot, Spring Cloud), C# (.NET), TypeScript (NestJS), Python (FastAPI), C++
 - **Frontend:** TypeScript, JavaScript, React, Angular, Tailwind CSS
 - **Data & Infrastructure:** PostgreSQL, SQL Server, Docker, GitHub Actions (CI/CD), Linux, Git
 
