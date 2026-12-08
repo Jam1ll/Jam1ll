@@ -1,4 +1,4 @@
-# Hi, I'm Jamil Guzmán
+# Hi
 
 **Software Developer** focused on backend architecture, distributed systems, and full-stack web development. Currently pursuing a B.S. in Computer Science Engineering.
 
