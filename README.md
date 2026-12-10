@@ -1,10 +1,27 @@
-# Jamil Guzmán
+<div align="center">
 
-**Software Developer** specializing in **backend architecture, cloud-native microservices, and distributed systems**. Currently pursuing a B.S. in **Computer Science Engineering** at PUCMM and certified as a **Cloud Architect Certification Expert**.
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=780&height=65&lines=Jamil+Guzm%C3%A1n;Full-Stack+Developer;Cloud-Native+Microservices+Engineer;Distributed+Systems+%26+DevOps" alt="Typing SVG" />
+  </a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jamil%20Guzm%C3%A1n-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamilguzman/)
-[![Email](https://img.shields.io/badge/Email-jamilguzman202%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamilguzman202@gmail.com)
-[![Live Project](https://img.shields.io/badge/Live_Demo-zielrep.app-0B0F19?style=for-the-badge&logo=pwa&logoColor=white)](https://zielrep.app)
+  <p>
+    <strong>Software Developer</strong> specializing in <strong>backend architecture, cloud-native microservices, and distributed systems</strong>.<br/>
+    Currently pursuing a B.S. in <strong>Computer Science Engineering</strong> at PUCMM and certified as a <strong>Cloud Architect Certification Expert</strong>.
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/jamilguzman/">
+      <img src="https://img.shields.io/badge/LinkedIn-Jamil%20Guzm%C3%A1n-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:jamilguzman202@gmail.com">
+      <img src="https://img.shields.io/badge/Email-jamilguzman202%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://zielrep.app">
+      <img src="https://img.shields.io/badge/Live_Demo-zielrep.app-0B0F19?style=for-the-badge&logo=pwa&logoColor=white" alt="Live Project" />
+    </a>
+  </p>
+
+</div>
 
 ---
 
