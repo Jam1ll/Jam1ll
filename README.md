@@ -24,7 +24,7 @@
 #### Microservices & Distributed Systems
 | Project | Overview | Key Tech |
 | :--- | :--- | :--- |
-| **[ZielRep](https://zielrep.app)**<br><sub>[Backend Repo](https://github.com/Jam1ll/myfitness-backend) · [Mobile/PWA Repo](https://github.com/Jam1ll/myfitness-mobile)</sub> | Full-stack cloud-native fitness & workout platform featuring 6 microservices (Database-per-Service), reactive JWT Gateway, Redis rate-limiting/idempotency, Kafka domain events, and an installable Expo PWA localized in 8 languages. | Java 21, Spring Boot 4.1, Spring Cloud (Gateway, OpenFeign, Resilience4j), Kafka, Redis, PostgreSQL, Kubernetes, Cloudflare Tunnel, Expo |
+| **[ZielRep](https://zielrep.app)**<br><sub>[Backend](https://github.com/Jam1ll/myfitness-backend) · [Mobile/PWA](https://github.com/Jam1ll/myfitness-mobile)</sub> | Full-stack cloud-native fitness & workout platform featuring 6 microservices (Database-per-Service), reactive JWT Gateway, Redis rate-limiting/idempotency, Kafka domain events, and an installable Expo PWA localized in 8 languages. | Java 21, Spring Boot 4.1, Spring Cloud (Gateway, OpenFeign, Resilience4j), Kafka, Redis, PostgreSQL, Kubernetes, Cloudflare Tunnel, Expo |
 
 #### Full-Stack Applications & RESTful APIs
 | Project | Overview | Focus |
