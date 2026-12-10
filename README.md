@@ -1,4 +1,4 @@
-# Hello, I'm Jamil Guzmán
+# Jamil Guzmán
 
 **Software Developer** specializing in **backend architecture, cloud-native microservices, and distributed systems**. Currently pursuing a B.S. in **Computer Science Engineering** at PUCMM and certified as a **Cloud Architect Certification Expert**.
 
