@@ -35,12 +35,17 @@
 
 ### Activity, Stats & Languages
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jam1ll/Jam1ll/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jam1ll/Jam1ll/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Jam1ll/Jam1ll/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
 <br/>
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Jam1ll&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E6EDF3&ring_color=38BDF8" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jam1ll&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3" alt="Top Languages" />
-</div>
+
 
 ---
 
