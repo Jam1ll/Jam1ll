@@ -43,6 +43,11 @@
   </picture>
 </div>
 
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Jam1ll&custom_title=Jam1ll%27s%20GitHub%20Stats&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E6EDF3&ring_color=38BDF8" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jam1ll&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3" alt="Top Languages" />
+</div>
+
 <br/>
 
 
